@@ -1,0 +1,9 @@
+# FLORES French → English 翻译任务
+# 使用 FLORES-200 数据集的 devtest split (1012 samples)
+
+include: _flores_common_yaml
+task: flores_fr-en
+doc_to_text: 'French sentence: {{sentence_fra_Latn}}
+
+  English sentence:'
+doc_to_target: '{{sentence_eng_Latn}}'

@@ -1,0 +1,7 @@
+# FLORES 英语-法语翻译任务组
+# 包含双向翻译: English→French 和 French→English
+
+group: flores_enfr
+task:
+  - flores_en-fr
+  - flores_fr-en

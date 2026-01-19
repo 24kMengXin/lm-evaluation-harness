@@ -1,0 +1,37 @@
+# FLORES 英语-法语翻译任务通用配置
+# 数据集: facebook/flores (FLORES-200)
+# 包含 dev (997 samples) 和 devtest (1012 samples) splits
+
+dataset_path: facebook/flores
+dataset_name: all
+output_type: generate_until
+
+# 数据分割
+training_split: dev
+validation_split: dev
+test_split: devtest
+fewshot_split: dev
+
+target_delimiter: ''
+
+# 生成配置
+generation_kwargs:
+  until:
+    - "\n"
+  do_sample: false
+  temperature: 0.0
+
+# 评估指标
+metric_list:
+  - metric: bleu
+    aggregation: bleu
+    higher_is_better: true
+  - metric: ter
+    aggregation: ter
+    higher_is_better: false
+  - metric: chrf
+    aggregation: chrf
+    higher_is_better: true
+
+metadata:
+  version: 1.0
